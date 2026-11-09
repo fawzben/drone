@@ -294,7 +294,7 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 
 **What to do** : 
 
-- CAD : take into account printer's parameters to do press fit on components OR zip-ties + blue tack does the trick
+- CAD : take into account printer's parameters to do press fit on components OR zip-ties + blue tack does the trick (OR LOOK INTO 3M DOUBLE SIDED VIBRATION DAMPENING TAPE !)
 
 ## Entry 14 (3/11/12)
 
