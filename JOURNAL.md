@@ -191,9 +191,9 @@ This sequence happens with a frequency of $\approx200\left\lbrack Hz\right\rbrac
 
 - [x] Motor matrix mixer : how each motor will act to correct the PID error
 
-- [ ] ESP32 output on ESC : exactly how signal translates to motor speed
+- [x] ESP32 output on ESC : exactly how signal translates to motor speed
 
-- [ ] Buy and plug in radio receiver
+- [x] Buy and plug in radio receiver
 
 
 ## Entry 9 (30/08/26)
@@ -299,7 +299,7 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 
 - CAD : take into account printer's parameters to do press fit on components OR zip-ties + blue tack does the trick (OR LOOK INTO 3M DOUBLE SIDED VIBRATION DAMPENING TAPE !)
 
-## Entry 14 (3/11/12)
+## Entry 14 (3/11/26)
 
 - Printed that 2nd version & soldered a bit to ESP32
 <img width=45% height=45% alt="IMG_7063" src="https://github.com/user-attachments/assets/f27c5fae-8f83-4d75-8661-a738786db6dc" />
@@ -321,6 +321,22 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 2. solder 1 motor to ESP32
 3. cut pins on ESP32
 4. unsolder and remove pins on IMU (will try and solder through the holes to keep the IMU flat)
+
+
+## Entry 15 (11/11/26)
+
+- reprinted a v3 and v4 to fix problems, soldered basically all the wiring (relieved 🫠) , bought M3 screws and bolts, soldered M2, and started building the frame
+
+### Documentation
+
+<img width=30% height=30% alt="IMG_7108" src="https://github.com/user-attachments/assets/b9edcd33-4daa-43f5-9c99-1029c3795d6f" />
+<img width=30% height=30% alt="IMG_7107" src="https://github.com/user-attachments/assets/455dffc5-f46b-4ef6-a344-f493897474de" />
+<img width=30% height=30% alt="IMG_7106" src="https://github.com/user-attachments/assets/a19784bc-6430-4b92-8693-eeb2ac164783" />
+<img width=30% height=30% alt="IMG_7105" src="https://github.com/user-attachments/assets/c5a6916b-0a1e-4b68-9955-4cc22b1710c9" />
+<img width=30% height=30% alt="IMG_7104" src="https://github.com/user-attachments/assets/ee8a2461-17bb-48a3-9b8a-d45adbe1f7cf" />
+<img width=30% height=30% alt="IMG_7103" src="https://github.com/user-attachments/assets/3b253e0f-c213-492f-8c73-ed5b2676166e" />
+<img width=30% height=30% alt="IMG_7102" src="https://github.com/user-attachments/assets/73ea25a5-fe7f-41af-9e07-c74febbcce17" />
+<img width=30% height=30% alt="IMG_7101" src="https://github.com/user-attachments/assets/5544d35c-4b59-4763-9dc2-0c39144d7d58" />
 
 
 
