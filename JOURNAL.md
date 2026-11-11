@@ -238,6 +238,9 @@ Pins layout (kinda arbitrary, just avoid strapping and input-only pins):
 4. M4 (Front-Left): GPIO 26
 
 
+**ACTUALLY M2 AND M4 are INVERTED : CHANGE YOUR PROGRAM FOR THIS
+
+
 Arming and safety :
 
 
@@ -318,6 +321,7 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 2. solder 1 motor to ESP32
 3. cut pins on ESP32
 4. unsolder and remove pins on IMU (will try and solder through the holes to keep the IMU flat)
+
 
 
 
