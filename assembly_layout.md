@@ -14,3 +14,5 @@
 
 stand offs to go throuh all 3
 
+TX (green) goes to 33 => set P33 as RX2
+RX (white) goes to 33 => set P32 as TX2
