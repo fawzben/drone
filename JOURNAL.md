@@ -351,6 +351,12 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 
 - I will isolate and hopefully find the problem
 
+ - [x] check voltage across buck converter (shows 5V, so good)
+ - [ ] check voltage across ESP
+ - [ ] check ESP dewired to everything
+ - [ ] try different program
+ - [ ] maybe no problem ??
+ 
 
 
 
