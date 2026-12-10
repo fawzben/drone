@@ -338,6 +338,20 @@ Got the RX code into main program, works well, gives me real time motor pulsatio
 <img width=30% height=30% alt="IMG_7102" src="https://github.com/user-attachments/assets/73ea25a5-fe7f-41af-9e07-c74febbcce17" />
 <img width=30% height=30% alt="IMG_7101" src="https://github.com/user-attachments/assets/5544d35c-4b59-4763-9dc2-0c39144d7d58" />
 
+## ENtry 16 (10.12.26)
+
+- been a while, in the mean time I soldered everything and built the drone
+
+<img width=30% height=30% alt="IMG_7181" src="https://github.com/user-attachments/assets/8041b738-c138-4fe8-80f1-4403b5637c24" />
+<img width=30% height=30% alt="IMG_7128" src="https://github.com/user-attachments/assets/a9a2d0cb-65d5-424b-af18-953f75470d4e" />
+<img width=30% height=30% alt="IMG_7127" src="https://github.com/user-attachments/assets/4e2e44d6-9c3d-45da-9d77-7f22583ab66c" />
+
+
+- problem : 1st ESP grilled, and 2nd one probably as well (replaced it and resoldered everything)
+
+- I will isolate and hopefully find the problem
+
+
 
 
 
